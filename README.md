@@ -1,54 +1,47 @@
-# SOLUPAY
+# Solupay
 
-`Análise e Desenvolvimento de Sistemas`
+_Gestão Financeira Descomplicada: Planeje, controle e prospere._
 
-`Desenvolvimento de uma Aplicação Distribuída`
+O **Solupay** é uma plataforma digital inovadora voltada para o controle financeiro pessoal e coletivo, desenvolvida para oferecer aos usuários uma visão clara, prática e integrada de suas finanças. A ferramenta permite registrar e categorizar receitas e despesas, acompanhar investimentos, definir metas e analisar padrões de consumo por meio de relatórios e gráficos personalizados. 
 
-`4° Semestre`
+Com acesso multiplataforma e sincronização em tempo real, o sistema possibilita o gerenciamento financeiro a partir de qualquer dispositivo, promovendo organização, segurança e colaboração entre diferentes perfis de usuários.
 
-O Solupay é uma plataforma digital inovadora voltada para o controle financeiro pessoal e coletivo, desenvolvida para oferecer aos usuários uma visão clara, prática e integrada de suas finanças. A ferramenta permite registrar e categorizar receitas e despesas, acompanhar investimentos, definir metas e analisar padrões de consumo por meio de relatórios e gráficos personalizados. Com acesso multiplataforma e sincronização em tempo real, o sistema possibilita o gerenciamento financeiro a partir de qualquer dispositivo, promovendo organização, segurança e colaboração entre diferentes perfis de usuários.
+Mais do que um aplicativo de finanças, o Solupay busca ser um parceiro estratégico de planejamento econômico, ajudando indivíduos e famílias a reduzir dívidas, investir melhor e construir hábitos financeiros saudáveis. O propósito deste projeto é democratizar o acesso a uma gestão eficiente do dinheiro, unindo tecnologia, simplicidade e análise inteligente para garantir maior estabilidade e qualidade de vida aos usuários.
 
-Mais do que um aplicativo de finanças, o Solupay busca ser um parceiro estratégico de planejamento econômico, ajudando indivíduos e famílias a reduzir dívidas, investir melhor e construir hábitos financeiros saudáveis. Seu propósito é democratizar o acesso a uma gestão eficiente do dinheiro, unindo tecnologia, simplicidade e análise inteligente para garantir maior estabilidade e qualidade de vida aos usuários.
+## 💻 Minha Contribuição
 
-## Integrantes
+Este projeto foi desenvolvido em equipe como Trabalho de Conclusão (TCC) da disciplina **Desenvolvimento de uma Aplicação Distribuída** do curso de **Análise e Desenvolvimento de Sistemas** (PUC Minas). 
 
-* Ana Clara Santos de Paula
-* Emily Gabriela Avelino Rodrigues
-* Estefany Bianca de Paula
-* Maria Eduarda Rodrigues Antunes
-* Mauricio Thales Alves de Azevedo Neto
-* Vitor Hugo Braga da Silva
+A minha atuação, juntamente com o restante da equipe, percorreu toda a estrutura da aplicação atuando com desenvolvimento Full Stack: **Frontend Web & Mobile, construção de APIs Rest (Backend 01 e 02) e integração com o Banco de Dados.**
 
-## Orientador
+## 🛠 Tecnologias Utilizadas
 
-* Felipe Augusto Lara Soares
+Este ecossistema foi dividido em múltiplas frentes conectadas:
 
-## Instruções de utilização
+* **Frontend Web:** (Código base em `src/frontendWeb`)
+* **Frontend Mobile:** (Código base em `src/frontendMobile`)
+* **Backend:** Arquitetos em serviços independentes 
+  * `src/backend01` 
+  * `src/backend02`
+* **Testes e Qualidade:** Coberto com testes de unidade, integração e sistema (utilizando _Jest_). 
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+## 🚀 Como Executar
 
-# Documentação
+*(Instruções detalhadas de inicialização do ambiente local podem ser encontradas dentro do [README do Código Fonte](src/README.md))*
 
-<ol>
-<li><a href="docs/01-Documentação de Contexto.md"> Documentação de Contexto</a></li>
-<li><a href="docs/02-Especificação do Projeto.md"> Especificação do Projeto</a></li>
-<li><a href="docs/03-Metodologia.md"> Metodologia</a></li>
-<li><a href="docs/04-Projeto de Interface.md"> Projeto de Interface</a></li>
-<li><a href="docs/05-Arquitetura da Solução.md"> Arquitetura da Solução</a></li>
-<li><a href="docs/06-Template Padrão da Aplicação.md"> Template Padrão da Aplicação</a></li>
-<li><a href="docs/07-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="docs/08-Registro de Testes Unitários.md"> Registro de Testes Unitários</a></li>
-<li><a href="docs/09-Registro de Testes de Integração.md"> Registro de Testes de Integração</a></li>
-<li><a href="docs/10-Registro de Testes de Sistema.md"> Registro de Testes de Sistema</a></li>
-<li><a href="docs/11-Registro de Contribuição.md"> Registro de Contribuição</a></li>
-<li><a href="docs/12-Apresentação do Projeto.md"> Apresentação do Projeto</a></li>
-<li><a href="docs/13-Referências.md"> Referências</a></li>
-</ol>
+## 📚 Documentação Técnica (Acadêmica)
 
-# Código
+Para detalhes profundos da Engenharia e Arquitetura de Software do projeto, consulte a documentação oficial entregue à universidade:
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+1. [Documentação de Contexto](docs/01-Documentação%20de%20Contexto.md)
+2. [Especificação do Projeto](docs/02-Especificação%20do%20Projeto.md)
+3. [Metodologia](docs/03-Metodologia.md)
+4. [Projeto de Interface](docs/04-Projeto%20de%20Interface.md)
+5. [Arquitetura da Solução](docs/05-Arquitetura%20da%20Solução.md)
+6. [Template Padrão da Aplicação](docs/06-Template%20Padrão%20da%20Aplicação.md)
+7. [Programação de Funcionalidades](docs/07-Programação%20de%20Funcionalidades.md)
+8. [Registro de Testes](docs/08-Registro%20de%20Testes%20Unitários.md)
+9. [Apresentação do Projeto](presentation/README.md)
 
-# Apresentação
-
-<li><a href="presentation/README.md"> Apresentação da solução</a></li>
+---
+_Aviso Acadêmico: Desenvolvido em colaboração com Ana Clara, Emily Gabriela, Estefany Bianca, Maria Eduarda e Vitor Hugo, sob orientação do Profº Felipe Augusto Lara Soares._
