@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+.recharts-wrapper:focus {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  
+  .recharts-surface:focus {
+    outline: none !important;
+  }
+  
+  .recharts-default-legend:focus {
+    outline: none !important;
+  }
+  
+  .recharts-sector:focus,
+  .recharts-layer:focus {
+    outline: none !important;
+  }
+  
+  .recharts-responsive-container:focus {
+    outline: none !important;
+  }

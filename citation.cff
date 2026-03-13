@@ -1,0 +1,33 @@
+message: Please cite this software using these metadata.
+title: Solupay
+authors:
+  - family-names: Avelino Rodrigues
+    given-names: Emily Gabriela
+  - family-names: de Paula 
+    given-names: Estefany Bianca
+  - family-names: Alves de Azevedo Neto 
+    given-names: Mauricio Thales
+  - family-names: Braga da Silva
+    given-names: Vitor Hugo
+  - family-names: Rodrigues Antunes
+    given-names: Maria Eduarda
+  - family-names: Santos de Paula
+    given-names: Ana Clara 
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Lara Soares
+    given-names: Felipe Augusto
+keywords:
+  - "Finanças pessoais"
+  - "Gestão financeira"
+  - "SaaS"
+  - "Multiplataforma"
+  - "Aplicação web"
+  - "Dashboard financeiro"
+  - "Controle de gastos"
+  - "Microempreendedores"
+  - "Orçamento familiar"
+  - "Saúde financeira"
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-2-e4-proj-infra-t3-financas/tree/main
+version: 1.0.0
+date-released: 2023-10-31

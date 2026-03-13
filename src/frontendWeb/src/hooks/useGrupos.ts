@@ -1,0 +1,28 @@
+import { useState, useEffect } from 'react';
+import type { Grupo } from '../@types/grupo';
+import { fetchGrupos } from '../services/api';
+
+export function useGrupos() {
+  const [grupos, setGrupos] = useState<Grupo[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const loadData = async () => {
+    try {
+      setIsLoading(true);
+      setError(null);
+      const data = await fetchGrupos();
+      setGrupos(data);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Ocorreu um erro desconhecido.');
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadData();
+  }, []);
+
+  return { grupos, isLoading, error, mutate: loadData };
+}
